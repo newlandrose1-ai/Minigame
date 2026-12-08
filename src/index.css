@@ -1,0 +1,205 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: #f3e4cd;
+    background-color: #24160e;
+  }
+
+  .font-serif-baked {
+    font-family: 'Fraunces', Georgia, serif;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+/* Worn dark wooden worktop with warm amber overhead lamp glow and light flour dusting */
+.bakery-worktop {
+  background-color: #2b1a10;
+  background-image:
+    radial-gradient(ellipse 75% 50% at 22% 10%, rgba(217, 148, 66, 0.24), transparent 68%),
+    radial-gradient(ellipse 55% 45% at 82% 85%, rgba(168, 107, 46, 0.14), transparent 65%),
+    radial-gradient(circle at 18% 34%, rgba(247, 236, 218, 0.08) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 64% 28%, rgba(247, 236, 218, 0.07) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 46% 78%, rgba(247, 236, 218, 0.06) 0 1.2px, transparent 1.8px),
+    radial-gradient(circle at 86% 42%, rgba(247, 236, 218, 0.07) 0 1px, transparent 1.5px),
+    repeating-linear-gradient(
+      92deg,
+      rgba(20, 11, 6, 0.24) 0px,
+      rgba(20, 11, 6, 0.24) 2px,
+      rgba(68, 42, 24, 0.13) 2px,
+      rgba(68, 42, 24, 0.13) 14px,
+      rgba(35, 21, 12, 0.18) 14px,
+      rgba(35, 21, 12, 0.18) 26px
+    );
+}
+
+/* Brushed and lightly scratched stainless-steel prep tray with warm overhead rim catchlight */
+.scratched-metal-tray {
+  background-color: #3f4349;
+  background-image:
+    radial-gradient(ellipse 85% 65% at 28% 18%, rgba(236, 206, 162, 0.15), transparent 68%),
+    radial-gradient(ellipse 90% 70% at 50% 35%, rgba(186, 192, 200, 0.14), transparent 72%),
+    radial-gradient(circle at 24% 62%, rgba(244, 232, 212, 0.12) 0 1px, transparent 1.6px),
+    radial-gradient(circle at 78% 25%, rgba(244, 232, 212, 0.1) 0 1px, transparent 1.6px),
+    repeating-linear-gradient(
+      148deg,
+      rgba(255, 255, 255, 0.032) 0px,
+      rgba(255, 255, 255, 0.032) 1px,
+      transparent 1px,
+      transparent 9px
+    ),
+    repeating-linear-gradient(
+      24deg,
+      rgba(0, 0, 0, 0.04) 0px,
+      rgba(0, 0, 0, 0.04) 1px,
+      transparent 1px,
+      transparent 17px
+    ),
+    linear-gradient(180deg, #51565f 0%, #3a3e45 55%, #2d3136 100%);
+  box-shadow:
+    inset 0 2px 10px rgba(0, 0, 0, 0.58),
+    inset 0 1px 0 rgba(255, 232, 196, 0.2),
+    0 12px 26px rgba(0, 0, 0, 0.5);
+}
+
+/* Recessed inner tray bed with deepened perimeter shadow and warm flour-dusted steel */
+.tray-bed {
+  background-color: #272a2f;
+  background-image:
+    radial-gradient(ellipse 80% 70% at 35% 30%, rgba(226, 192, 146, 0.08), transparent 70%),
+    radial-gradient(circle at 22% 28%, rgba(246, 236, 216, 0.14) 0 1px, transparent 1.6px),
+    radial-gradient(circle at 73% 68%, rgba(246, 236, 216, 0.11) 0 1px, transparent 1.6px),
+    radial-gradient(circle at 48% 52%, rgba(246, 236, 216, 0.09) 0 0.8px, transparent 1.5px),
+    repeating-linear-gradient(
+      142deg,
+      rgba(255, 255, 255, 0.022) 0px,
+      rgba(255, 255, 255, 0.022) 1px,
+      transparent 1px,
+      transparent 11px
+    ),
+    linear-gradient(180deg, #2b2f35 0%, #23262b 100%);
+  box-shadow:
+    inset 0 6px 18px rgba(8, 6, 5, 0.72),
+    inset 0 -2px 8px rgba(0, 0, 0, 0.45),
+    0 1px 0 rgba(255, 234, 200, 0.12);
+}
+
+/* Warm dark-timber order plaque styled after the Baked bench sign */
+.order-slate {
+  background-color: #311d11;
+  background-image:
+    radial-gradient(ellipse 85% 70% at 20% 20%, rgba(217, 148, 66, 0.16), transparent 65%),
+    linear-gradient(180deg, rgba(64, 39, 23, 0.94) 0%, rgba(40, 24, 14, 0.96) 100%);
+  border: 1.5px solid #593a22;
+  box-shadow:
+    inset 0 1px 0 rgba(246, 214, 165, 0.16),
+    inset 0 -2px 6px rgba(0, 0, 0, 0.45),
+    0 4px 10px rgba(0, 0, 0, 0.42);
+}
+
+/* Dark riveted metal plaque style from the Baked menu buttons */
+.baked-plaque {
+  background: linear-gradient(180deg, #45474b 0%, #323438 52%, #26282b 100%);
+  border: 1.5px solid #1b1613;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 235, 205, 0.14),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.45),
+    0 3px 8px rgba(0, 0, 0, 0.45);
+}
+
+.baked-plaque-active {
+  background: linear-gradient(180deg, #5d4528 0%, #44311b 55%, #332312 100%);
+  border: 1.5px solid #b88a4a;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 224, 175, 0.25),
+    0 0 0 1px rgba(184, 138, 74, 0.35),
+    0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* Scratched steel digital scale housing + dark recessed LCD */
+.scale-lcd {
+  background: linear-gradient(180deg, #1d221d 0%, #262c25 100%);
+  border: 1.5px solid #141714;
+  box-shadow:
+    inset 0 2px 7px rgba(0, 0, 0, 0.78),
+    0 1px 0 rgba(255, 234, 200, 0.12);
+}
+
+/* Transparent zip-top plastic baggie on the worktop */
+.transparent-baggie {
+  background:
+    linear-gradient(
+      128deg,
+      rgba(255, 255, 255, 0.2) 0%,
+      rgba(255, 255, 255, 0.03) 30%,
+      rgba(235, 226, 210, 0.07) 58%,
+      rgba(255, 255, 255, 0.16) 74%,
+      rgba(255, 255, 255, 0.05) 100%
+    );
+  border: 2px solid rgba(242, 232, 216, 0.5);
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 248, 236, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.42),
+    inset 0 -10px 22px rgba(245, 236, 220, 0.12),
+    0 12px 28px rgba(0, 0, 0, 0.48);
+}
+
+@keyframes hand-tremor {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(-1.5px, 1px);
+  }
+  50% {
+    transform: translate(1.5px, -1px);
+  }
+  75% {
+    transform: translate(-1px, -1px);
+  }
+}
+
+@keyframes piece-settle {
+  0% {
+    opacity: 0.4;
+    transform: translate3d(0, -10px, 0)
+      rotate(calc(var(--settle-rest, 0deg) + var(--settle-r0, -7deg)))
+      scale(0.92);
+  }
+  42% {
+    opacity: 1;
+    transform: translate3d(0, 1.5px, 0)
+      rotate(calc(var(--settle-rest, 0deg) + var(--settle-r1, 4deg)))
+      scale(1.02);
+  }
+  74% {
+    opacity: 1;
+    transform: translate3d(0, -0.5px, 0)
+      rotate(calc(var(--settle-rest, 0deg) + var(--settle-r2, -1.6deg)))
+      scale(0.995);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(var(--settle-rest, 0deg)) scale(1);
+  }
+}
+
+.piece-settle-in {
+  transform: rotate(var(--settle-rest, 0deg));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .shaky-hands-target:hover {
+    animation: hand-tremor 180ms ease-in-out infinite;
+  }
+
+  .piece-settle-in {
+    animation: piece-settle var(--settle-duration, 255ms)
+      cubic-bezier(0.22, 1, 0.36, 1) 1;
+  }
+}

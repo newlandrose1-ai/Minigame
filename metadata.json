@@ -1,0 +1,6 @@
+{
+  "name": "Salt-Bagging Minigame",
+  "description": "Staged implementation of the Salt-Bagging serving minigame for the BakingMinigame phase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
